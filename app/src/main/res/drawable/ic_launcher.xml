@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Простая иконка: фигура в наклоне на тёмном фоне -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path android:fillColor="#1B1F24" android:pathData="M0,0h48v48h-48z" />
+    <path
+        android:strokeColor="#2ECC71"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M16,40 L18,30 L16,22 L30,14 M18,30 L20,40 M30,14 L32,12" />
+    <path android:fillColor="#FFFFFF" android:pathData="M34,10m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path android:fillColor="#F1C40F" android:pathData="M23,26h6v6h-6z" />
+</vector>

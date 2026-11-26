@@ -1,0 +1,12 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+app/src/main/assets/pose_landmarker_full.task
+build-log.txt
+test-log.txt
+hs_err_pid*.log
+CLAUDE.local.md

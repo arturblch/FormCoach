@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FormCoach RDL</string>
+    <string name="btn_switch">Камера ⟲</string>
+    <string name="btn_video">Видео</string>
+    <string name="btn_live">Живая камера</string>
+    <string name="btn_reset">Сброс</string>
+    <string name="btn_report">Итог</string>
+    <string name="need_camera">Нужен доступ к камере, чтобы анализировать технику.</string>
+</resources>
